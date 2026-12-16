@@ -1,0 +1,12 @@
+{
+    "PIXELS_PER_IMAGE": 784,
+    "IN_NEURONS": 784,
+    "HIDDEN_NEURONS": 392,
+    "OUT_NEURONS": 10,
+    "PATH_W_B": "saved_weights_bias",
+    
+    "PATH_PREW_B": "saved_weights_bias/pretrained_weights_bias.npz",
+    "PATH_SELW_B": "saved_weights_bias/selftrained_weights_bias.npz",
+    "PATH_ISTRAINED": "config/istrained.json"
+    
+}
