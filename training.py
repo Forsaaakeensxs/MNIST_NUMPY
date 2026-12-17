@@ -1,17 +1,16 @@
 from main import NN
 from pathlib import Path
-"""This code is just a demonstrarion of how the Neuronal Network was trained"""
+"""
+Example: fine-tunes the pretrained network on a few MNIST images. This script IS NOT needed to use the app. 
+In the case that you run this script, it will create another .npz and you have to turn istrained.json to False. If you want to try it out, Go ahead.
+If you are a Linux/MacOS user you should change the paths slashes "\" to "/".
+"""
 
 N_BATCHES = 60000
 PIXELS_PER_IMAGE = 784
 SKIPPED_IMAGES = 0
 if __name__ == "__main__":
     import numpy as np
-    """
-    Example: fine-tunes the pretrained network on a few MNIST images. This script IS NOT needed to use the app. 
-    In the case that you run this script, it will create another .npz and you have to turn istrained.json to False. If you want to try it out, Go ahead.
-    If you are a Linux/MacOS user you should change the paths slashes "\" to "/".
-    """
     with open(r"data\MNIST\raw\train-labels-idx1-ubyte", "rb") as e:
         e.read(8)
         e.read(SKIPPED_IMAGES)
